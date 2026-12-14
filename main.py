@@ -1,6 +1,6 @@
 """Friday Force-Push Excuses — one-line entry for the make.fun bounty.
 
-Writes the excuse line to /output/entry.txt (UTF-8, one line).
+Writes the 125-byte excuse line to /output/entry.txt (UTF-8, one line).
 Python standard library only.
 """
 
