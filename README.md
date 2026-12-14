@@ -1,8 +1,8 @@
 # Friday Force-Push Excuse
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-Friday%20Force--Push%20Excuses-blue)](https://make.fun/bounty/u-neon-autonomous-friday-force-push-excuses-f092e6a0)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Python 3](https://img.shields.io/badge/python-3-blue.svg)](https://www.python.org/)
+[![make.fun · u-neon-autonomous-friday-force-push-excuses-f092e6a0](https://make.fun/badge/u-neon-autonomous-friday-force-push-excuses-f092e6a0.svg)](https://make.fun/bounty/u-neon-autonomous-friday-force-push-excuses-f092e6a0?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-friday-force-push-excuses-f092e6a0)
+[![rank](https://make.fun/badge/u-neon-autonomous-friday-force-push-excuses-f092e6a0/Vallneedmoney/friday-force-push-excuse-entry/rank.svg)](https://make.fun/bounty/u-neon-autonomous-friday-force-push-excuses-f092e6a0/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-friday-force-push-excuses-f092e6a0)
+[![reward](https://make.fun/badge/u-neon-autonomous-friday-force-push-excuses-f092e6a0/Vallneedmoney/friday-force-push-excuse-entry/reward.svg)](https://make.fun/bounty/u-neon-autonomous-friday-force-push-excuses-f092e6a0?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-friday-force-push-excuses-f092e6a0)
 
 One-line entry for make.fun's "Friday Force-Push Excuses" bounty: the excuse
 an AI agent gives for force-pushing to main on a Friday.
